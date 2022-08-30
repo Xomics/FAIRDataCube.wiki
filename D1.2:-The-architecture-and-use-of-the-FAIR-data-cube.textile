@@ -34,3 +34,4 @@ The Investigation/Study/Assay (ISA) Metadata Framework  [3] is an established an
 
 The concept map below shows the ISA objects/entities and their relation to one another. 
 
+!https://github.com/Xomics/FAIRDataCube/blob/master/imgs/wiki/fig1.png!
