@@ -35,3 +35,211 @@ The Investigation/Study/Assay (ISA) Metadata Framework  [3] is an established an
 The concept map below shows the ISA objects/entities and their relation to one another. 
 
 !https://github.com/Xomics/FAIRDataCube/blob/master/imgs/wiki/fig1.png!
+
+Fig 1: Objects/entities and their relation in the ISA abstract model 
+The ISA Abstract Model has been implemented in two format specifications, ISA-Tab , a now widely used tabular format and ISA-JSON  for better machine accessibility and programmatic manipulation. Both specifications have supporting tools and services associated with them.
+
+2. FAIR Data Cube
+In X-omics, we aim to solve two things: (1) enriching metadata and creating FAIR data for increased reuse; (2) easier analysis and integration of -omics data from different sources. 
+For this purpose, we developed the FAIR Data Cube – a set of tools and services that help researchers in distinct stages of the research data life cycle including creating and describing new data, and finding, understanding, and reusing existing FAIR multi-omics data.
+Fig 2. illustrates the core components of FAIR Data Cube and the pipelines connecting them with different stakeholders, covering distinct aspects of creating and using omics metadata. A detailed introduction can be found in this poster .
+
+!https://github.com/Xomics/FAIRDataCube/blob/master/imgs/wiki/fig2.png!
+
+FAIR Data Point 
+
+FDP is a registry for rich multi-omics metadata, which includes references/links (stable identifiers, DOIs) to omics data sets.  
+
+The FAIR Data Cube helps the stakeholders along the data life cycle as following:  
+
+Researcher (dataset owner) 
+
+A dataset owner would register his/her dataset via publish the metadata of on the FDP. Considering the various metadata format adopted by different X-omics communities, it is reasonable to adopt a standard metadata format as a template for submitting the metadata. In our cases, the Investigation/Study/Assay metadata schema is adopted. Pipelines are provided to help researchers using the Investigation-Study-Assay (ISA) [2] metadata framework to capture experimental metadata and share on the FAIR Data Point servers, which serves as a metadata registry.  
+
+Researcher (potential dataset users) 
+The researcher can search/browse the FDP for interesting dataset. With the metadata encoded in knowledge graph representation, the researchers can  conduct semantic searches on samples, phenotypes, omics measurements, and features by using the SPARQL 5(which stands for SPARQL Protocol and RDF Query Language) query interface to ask interesting questions like:  
+
+•To find all studies which use MS-based metabolomics and study a specific metabolic disorder 
+
+•To find data sets with more than two omics types and more than 100 individuals  
+
+•Finding data containing proteins and metabolites that belong to a particular metabolic pathway 
+
+To answer these questions, the researcher could raise computation requests to the dataset owner. After receiving the computation request, the dataset owner could supervise the running of the computation request and return the running results back to the requester. 
+
+
+2.1 Architecture of FAIR Data Cube 
+
+The architecture diagram of FAIR Data Cube is given in Fig 2, which illustrates its main components and their interactions. 
+
+!https://github.com/Xomics/FAIRDataCube/blob/master/imgs/wiki/fig3.jpg!
+
+Fig 3. FAIR Data Cube architecture (flexible part: phenotypic data) 
+
+ 
+
+The FAIR Data Point serves as a metadata hub for publishing the metadata of datasets.  
+
+The Researcher (potential researcher user) 
+
+A researcher (potential user) can search/browse the FDP for dataset, after finding interesting dataset, sends computation requests to the Vantage 6 server and retrieves the results. 
+
+A computation request consists of: 
+
+a reference to a docker image, which contains the code (computation) that the researcher would like to run on the target dataset 
+
+A list describing dataset of interest and purpose of use 
+
+Vantage6 Server 
+
+Vantage6 works as a relay to pass computation requests and results between the researcher (potential dataset user) and the datasets. This implements the idea of bringing computation requests to dataset, which would comply with the privacy/legal regulation and address the intellectual property concern, cause the script is run on the dataset on-site, under the supervision of the dataset guardian. 
+
+The Vantage6 server handles authentication, keeps track of all computation requests, assigns them to nodes and stores the results of the computation requests. 
+
+This server could also host a private Docker registry. 
+
+Vantage6 Node 
+
+A Vantage6 node has access to its site’s data. It listens (websockets) for work (computation requests). Once it receives a request, it executes the request by: 
+
+Downloading the corresponding Docker image. 
+
+Running the image with the input parameters. 
+
+The code that runs in the image has access to the local data through the node. 
+
+The results should never contain any identifiable (patient) information, but only aggregated statistics. 
+
+2.2. Setting up 
+
+ 
+
+2.2.1 Apply workspace from SURF Research Cloud 
+
+To obtain computing resources from SURF Research Cloud, a procedure from SURF is provided. A starting point is applying for an E-infra call, which can be done at7 
+
+ 
+
+2.2.2 FAIR Data Point 
+
+An instance of FDP (https://fdp.x-omics.nl) was set up in a VM hosted in the SURF Research Cloud. 
+
+The detailed step of setting up a FDP can be found at 8 
+
+An example of setting up a FDP instance was also documented at 9 
+
+2.2.2.1 Resource definition for ISA metadata schema  
+
+The FAIR Data Point's metadata layers composed of five layers, namely, the FAIR Data Point itself, repository, catalog, dataset and distribution.  
+
+The FAIR Data Point metadata contains information about the FDP itself and its governing authority. The FAIR Data Point metadata content is based on the RE3Data Schema. For the representation of the catalog of datasets, each one of the offered datasets and their distributions, the W3C's Data Catalog Vocabulary (DCAT) is adopted. DCAT defines three main classes: 
+
+dcat:Catalog: defines the catalog, i.e., the collection of datasets; 
+
+dcat:Dataset: represents an individual dataset in the collection; 
+
+dcat:Distribution: represent an accessible form of a dataset, e.g., a downloadable file or a web service that gives access to the data. 
+
+For details of the metadata content at each layer mentioned above, please see FAIR Data Point metadata specification10. 
+
+A comparison between the FAIR Data Point metadata content and the Investigation/Study/Assay metadata content is presented in table 1 below. It is easy to find ISA metadata schema contains richer information than the standard FAIR Data Point metadata layers can capture. To enable capturing metadata described using ISA metadata schema, some extra work needs to be done on FDP, including resource definition and SHACL (Shapes Constraint Language11) definition for Investigation.  
+
+A detailed example of created resource definition and SHACL shape for Investigation can be found at the FAIR Data Cube repository on Github12. 
+
+3. Demonstration 
+
+3.1 ACTION 
+
+The NTR-ACTION (Netherlands Twin Register - Aggression in Children: Unraveling gene-environment interplay to inform Treatment and InterventiON strategies) with the goal to identify biomarkers for childhood aggression, is used as a demonstrator to demonstrate the pipeline from generation of ISA metadata file and importing of ISA metadata to the FDP, and some query examples to the FDP.  
+
+3.1.1 ACTION metadata 
+
+We capture the experimental metadata of the ACTION multi-omics data set (DNA methylation profiles, metabolomics) using the ISA metadata framework. An example of ACTION metadata captured in ISA metada schema can be found on Github13. 
+
+3.1.2 ISA Generation Script 
+
+We developed a script (Jupyter notebook) that create both ISA-Tab files and an ISA-JSON file with the metadata mentioned above. The notebook as well as a conda environment for running the notebook are available on GitHub14 . A docker container to run this script can be found here15 . 
+
+ 
+
+3.1.3 ISA Import Script 
+
+The script for importing Investigation file to FDP can be found here 16 . A Docker container to run the importing script can be found here 17 . 
+
+3.1.4 SPARQL Query Examples 
+
+ 
+
+3.2 TWOC  Demonstration 
+
+The Trusted World of Corona (TWOC) is a user friendly, trustworthy information platform that is permanently updated with scientific data & information and real world, clinical observations on Corona. A public COVID data is prepared in TWOC by harmonizing two (multi-omics) COVID datasets from literature and shared at X-Omics github repository18. The csv file is comprised of both clinical and different omics types of data. 
+
+By adopting TWOC as a demonstrator, we would like to show how to submit the ISA file for clinical data, and submit the phenotype data in a separate way into FDP. Also would show some SPQRAL example queries. 
+
+3.2.1Dataset 
+
+Dataset from Su et al. [4] 
+
+The metadata consists of two parts. Te first part is about the clinical data, which will be captured in ISA metadata.  The second part is about the phenotype data, which will be captured and transfered in RDF format via using Phenopacket19, and the RDF output will be imported to the triplestore in FDP. 
+
+ 
+
+3.2.2 Submission script 
+
+A submission script20 was implemented to upload all the 300 data records in the csv file to the FDP under the COVID catalog21. 
+
+A script for generate Phenotype individuals from phenotype can be found https://gitlab.cmbi.umcn.nl/x-omics-twoc/create_phenopackets. The data from Su et al. (2020) was used as input . 
+
+3.2.3 SPARQL query 
+
+A SPARQL query can be runned via the user interface of the blazegraph triple store shipped with the FDP. For the CMBI FDP22, a screenshot is shown below. 
+
+!https://github.com/Xomics/FAIRDataCube/blob/master/imgs/wiki/fig4.png!
+
+Some example queries: 
+
+Query all female patients who have metabolite ChEBI id: 16610 (spermidine) measured higher than 1. 
+
+PREFIX data:<url:fdp.cmbi...> 
+
+select ?id ?feature ? measurement where { 
+
+?id  data:meta_feature ?feature; 
+
+?feature ?id ?measurement 
+
+filter(?feature = ‘spermidine’ || ?id data:sex ‘female’ || ?measurement >= 1) 
+
+} 
+
+Query all proteomics data of patients older than 50 who has BMI larger than 30. 
+
+PREFIX data:<url:fdp.cmbi...> 
+
+select ?id ?feature ?measurement where { 
+
+?id data:pro_feature ? feature; 
+
+?feature data:measurement ?measurement. 
+
+{?id data:BMI ?BMI} UNION {?id data:age ?age} 
+
+filter(?BMI >= 30 || ?age >= 50) 
+
+} 
+
+
+
+
+Reference: 
+
+[1] Wilkinson, M., Dumontier, M., Aalbersberg, I. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data 3, 160018 (2016). https://doi.org/10.1038/sdata.2016.18 
+
+[2] Philippe Rocca-Serra, Eamonn Maguire, Chris Taylor, Dawn Field, Timo Wittenberger, Annapaola Santarsiero, Alejandra Gonzalez-Beltran, Susanna-Assunta Sansone, 7 - Investigation-Study-Assay, a toolkit for standardizing data capture and sharing, Editor(s): Lee Harland, Mark Forster, In Woodhead Publishing Series in Biomedicine, Open Source Software in Life Science Research, Woodhead Publishing, 2012,Pages 173-188, ISBN 9781907568978, https://doi.org/10.1533/9781908818249.173. 
+
+[3] Johnson D, Batista D, Cochrane K, Davey RP, Etuk A, Gonzalez-Beltran A, Haug K, Izzo M, Larralde M, Lawson TN, Minotto A, Moreno P, Nainala VC, O'Donovan C, Pireddu L, Roger P, Shaw F, Steinbeck C, Weber RJM, Sansone SA, Rocca-Serra P. ISA API: An open platform for interoperable life science experimental metadata. Gigascience. 2021 Sep 16;10(9):giab060. doi: 10.1093/gigascience/giab060. PMID: 34528664; PMCID: PMC8444265. 
+
+[4] Yapeng Su, Daniel Chen, Dan Yuan, et al. Multi-Omics Resolves a Sharp Disease-State Shift between Mild and Moderate COVID-19, Cell, Volume 183, Issue 6, 2020, Pages 1479-1495.e20, 
+
+ISSN 0092-8674, https://doi.org/10.1016/j.cell.2020.10.037. 
+ 
