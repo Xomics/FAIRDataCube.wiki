@@ -16,6 +16,7 @@ We propose guidelines and tools to make -omics data FAIR at the source, to facil
 
 1.3 Investigation-Study-Assay
 
+
 2. FAIR Data Cube
 
 2.1 Architecture of FAIR Data Cube
@@ -27,6 +28,7 @@ We propose guidelines and tools to make -omics data FAIR at the source, to facil
 2.2.2 FAIR Data Point
 
 2.2.2.1 Resource definition for ISA metadata schema
+
 
 3. Demonstration
 
