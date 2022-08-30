@@ -6,51 +6,51 @@ The data analysis, integration and stewardship pillar of the Netherlands X-omics
 
 We propose guidelines and tools to make -omics data FAIR at the source, to facilitate reuse of -omics data, and to facilitate the integration of different layers of -omics data. The FAIR Data Cube is an important infrastructure component to achieve this.
 
-1. Preliminary
+"1. Preliminary":https://github.com/Xomics/FAIRDataCube/wiki/1.1-FAIR-Principles
 
 
 "1.1 FAIR Principles":https://github.com/Xomics/FAIRDataCube/wiki/1.1-FAIR-Principles
 
-1.2 Metadata in multi-omics studies
+"1.2 Metadata in multi-omics studies":https://github.com/Xomics/FAIRDataCube/wiki/1.2-Metadata-in-multi-omics-studies
 
 
-1.3 Investigation-Study-Assay
+"1.3 Investigation-Study-Assay":https://github.com/Xomics/FAIRDataCube/wiki/1.3-Investigation-Study-Assay
 
 
-2. FAIR Data Cube
+"2. FAIR Data Cube":https://github.com/Xomics/FAIRDataCube/wiki/2.-FAIR-Data-Cube
 
-2.1 Architecture of FAIR Data Cube
+"2.1 Architecture of FAIR Data Cube":2.1 Architecture of FAIR Data Cube
 
-2.2. Setting up
+"2.2. Setting up":https://github.com/Xomics/FAIRDataCube/wiki/2.2.-Setting-up
 
-2.2.1 Apply workspace from SURF Research Cloud
+"2.2.1 Apply workspace from SURF Research Cloud":https://github.com/Xomics/FAIRDataCube/wiki/2.2.1-Apply-workspace-from-SURF-Research-Cloud
 
-2.2.2 FAIR Data Point
+"2.2.2 FAIR Data Point":https://github.com/Xomics/FAIRDataCube/wiki/2.2.2-FAIR-Data-Point
 
-2.2.2.1 Resource definition for ISA metadata schema
+"2.2.2.1 Resource definition for ISA metadata schema":https://github.com/Xomics/FAIRDataCube/wiki/2.2.2.1-Resource-definition-for-ISA-metadata-schema
 
 
-3. Demonstration
+"3. Demonstration":https://github.com/Xomics/FAIRDataCube/wiki/3.1-ACTION
 
-3.1 ACTION
+"3.1 ACTION":https://github.com/Xomics/FAIRDataCube/wiki/3.1-ACTION
 
-3.1.1 ACTION metadata
+" 3.1.1 ACTION metadata":https://github.com/Xomics/FAIRDataCube/wiki/3.1.1-ACTION-metadata
 
-3.1.2 ISA Generation Script
+"3.1.2 ISA Generation Script":https://github.com/Xomics/FAIRDataCube/wiki/3.1.2-ISA-Generation-Script
 
-3.1.3 ISA Import Script
+"3.1.3 ISA Import Script":https://github.com/Xomics/FAIRDataCube/wiki/3.1.3-ISA-Import-Script
 
-3.1.4 SPARQL Query Examples
 
-3.2 TWOC Demonstration
 
-3.2.1Dataset
+"3.2 TWOC Demonstration":https://github.com/Xomics/FAIRDataCube/wiki/3.2-TWOC--Demonstration
 
-3.2.2 Submission script
+"3.2.1Dataset":https://github.com/Xomics/FAIRDataCube/wiki/3.2.1-Dataset
 
-3.2.3 SPARQL query
+"3.2.2 Submission script":https://github.com/Xomics/FAIRDataCube/wiki/3.2.2-Submission-script
 
-Reference:
+"3.2.3 SPARQL query":https://github.com/Xomics/FAIRDataCube/wiki/3.2.3-SPARQL-query
+
+"Reference:":https://github.com/Xomics/FAIRDataCube/wiki/Reference:
 
 
 
