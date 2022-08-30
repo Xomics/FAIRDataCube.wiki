@@ -8,7 +8,7 @@ We propose guidelines and tools to make -omics data FAIR at the source, to facil
 
 1. Preliminary
 
-1.1 FAIR Principles
+
 
 
 1.2 Metadata in multi-omics studies
