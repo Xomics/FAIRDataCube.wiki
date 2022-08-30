@@ -33,3 +33,4 @@ We adopt and develop metadata schemas for different omics data types and make us
 The Investigation/Study/Assay (ISA) Metadata Framework  [3] is an established and widely used set of open source community specifications and software tools for enabling discovery, exchange, and publication of metadata from experiments in the life sciences. 
 
 The concept map below shows the ISA objects/entities and their relation to one another. 
+
