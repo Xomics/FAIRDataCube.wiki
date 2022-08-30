@@ -50,7 +50,7 @@ We propose guidelines and tools to make -omics data FAIR at the source, to facil
 
 "3.2.3 SPARQL query":https://github.com/Xomics/FAIRDataCube/wiki/3.2.3-SPARQL-query
 
-"Reference:":https://github.com/Xomics/FAIRDataCube/wiki/Reference:
+"Reference":https://github.com/Xomics/FAIRDataCube/wiki/Reference:
 
 
 
