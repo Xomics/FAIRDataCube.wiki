@@ -38,15 +38,7 @@ A prototype FDCube implementation is being developed in collaboration with the T
 
 "3.1 ACTION":https://github.com/Xomics/FAIRDataCube/wiki/3.1-ACTION
 
-" 3.1.1 ACTION metadata":https://github.com/Xomics/FAIRDataCube/wiki/3.1.1-ACTION-metadata
-
-"3.1.2 ISA Generation Script":https://github.com/Xomics/FAIRDataCube/wiki/3.1.2-ISA-Generation-Script
-
-"3.1.3 ISA Import Script":https://github.com/Xomics/FAIRDataCube/wiki/3.1.3-ISA-Import-Script
-
-
-
-"3.2 TWOC Demonstration":https://github.com/Xomics/FAIRDataCube/wiki/3.2-TWOC--Demonstration
+"3.2 TWOC":https://github.com/Xomics/FAIRDataCube/wiki/3.2-TWOC--Demonstration
 
 
 "Reference":https://github.com/Xomics/FAIRDataCube/wiki/Reference:
