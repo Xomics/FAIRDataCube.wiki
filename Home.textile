@@ -48,11 +48,6 @@ A prototype FDCube implementation is being developed in collaboration with the T
 
 "3.2 TWOC Demonstration":https://github.com/Xomics/FAIRDataCube/wiki/3.2-TWOC--Demonstration
 
-"3.2.1Dataset":https://github.com/Xomics/FAIRDataCube/wiki/3.2.1-Dataset
-
-"3.2.2 Submission script":https://github.com/Xomics/FAIRDataCube/wiki/3.2.2-Submission-script
-
-"3.2.3 SPARQL query":https://github.com/Xomics/FAIRDataCube/wiki/3.2.3-SPARQL-query
 
 "Reference":https://github.com/Xomics/FAIRDataCube/wiki/Reference:
 
