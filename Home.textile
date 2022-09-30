@@ -27,13 +27,6 @@ A prototype FDCube implementation is being developed in collaboration with the T
 
 "2.2. Setting up":https://github.com/Xomics/FAIRDataCube/wiki/2.2.-Setting-up
 
-"2.2.1 Apply workspace from SURF Research Cloud":https://github.com/Xomics/FAIRDataCube/wiki/2.2.1-Apply-workspace-from-SURF-Research-Cloud
-
-"2.2.2 FAIR Data Point":https://github.com/Xomics/FAIRDataCube/wiki/2.2.2-FAIR-Data-Point
-
-"2.2.2.1 Resource definition for ISA metadata schema":https://github.com/Xomics/FAIRDataCube/wiki/2.2.2.1-Resource-definition-for-ISA-metadata-schema
-
-
 "3. Demonstration":https://github.com/Xomics/FAIRDataCube/wiki/3.1-ACTION
 
 "3.1 ACTION":https://github.com/Xomics/FAIRDataCube/wiki/3.1-ACTION
