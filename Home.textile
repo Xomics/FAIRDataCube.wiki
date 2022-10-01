@@ -25,7 +25,7 @@ The FAIR Data Cube (FDCube) is an important infrastructure component in the Neth
 "3.2 TWOC":https://github.com/Xomics/FAIRDataCube/wiki/3.2-Trusted-World-of-Corona-(TWOC)
 
 
-"Reference":https://github.com/Xomics/FAIRDataCube/wiki/Reference:
+"Reference":https://github.com/Xomics/FAIRDataCube/wiki/Reference
 
 
 
