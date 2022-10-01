@@ -18,7 +18,7 @@ The FAIR Data Cube (FDCube) is an important infrastructure component in the Neth
 
 "2.2. Setting up":https://github.com/Xomics/FAIRDataCube/wiki/2.2.-Setting-up
 
-"3. Demonstration":https://github.com/Xomics/FAIRDataCube/wiki/3.1-ACTION
+"3. Demonstration":https://github.com/Xomics/FAIRDataCube/wiki/3.-Demonstration
 
 "3.1 ACTION":https://github.com/Xomics/FAIRDataCube/wiki/3.1-ACTION
 
