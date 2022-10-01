@@ -1,4 +1,4 @@
-The FAIR Data Cube is an important infrastructure component in the Netherlands "X-omics":https://x-omics.nl/ initiative to make -omics data FAIR at the source, facilitate the reuse of -omics data, and facilitate the integration of different layers of -omics data. 
+The FAIR Data Cube (FDCube) is an important infrastructure component in the Netherlands "X-omics":https://x-omics.nl/ initiative to make -omics data FAIR at the source, facilitate the reuse of -omics data, and facilitate the integration of different layers of -omics data. 
 
 
 To facilitate the creation of FAIR multi-omics data and metadata, We adopt and develop metadata schemas for different omics data types, and make use of the Investigation-Study-Assay (ISA) metadata framework to capture experimental metadata. Example workflows to create ISA metadata are publicly shared. A set of accompanying tools facilitates the dataset owner to import the general study metadata to a FAIR Data Point (FDP) instance, which serves as a public metadata registry inside the FDCube.
