@@ -1,4 +1,4 @@
-1. Wilkinson, M., Dumontier, M., Aalbersberg, I. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data 3, 160018 ([2](https://github.com/Xomics/FAIRDataCube/wiki/D1.2:-The-architecture-and-use-of-the-FAIR-data-cube#fn2)016). https://doi.org/10.1038/sdata.2016.18
+1. Wilkinson, M., Dumontier, M., Aalbersberg, I. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data 3, 160018 (2016). https://doi.org/10.1038/sdata.2016.18
 
 2. Philippe Rocca-Serra, Eamonn Maguire, Chris Taylor, Dawn Field, Timo Wittenberger, Annapaola Santarsiero, Alejandra Gonzalez-Beltran, Susanna-Assunta Sansone, 7 – Investigation-Study-Assay, a toolkit for standardizing data capture and sharing, Editor(s): Lee Harland, Mark Forster, In Woodhead Publishing Series in Biomedicine, Open Source Software in Life Science Research, Woodhead Publishing, 2012,Pages 173-188, ISBN 9781907568978, https://doi.org/10.15[3](https://github.com/Xomics/FAIRDataCube/wiki/D1.2:-The-architecture-and-use-of-the-FAIR-data-cube#fn3)3/9781908818249.173.
 
