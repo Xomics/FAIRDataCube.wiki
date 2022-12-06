@@ -11,7 +11,7 @@
 
 6. Boomsma, D. I. Aggression in children: unravelling the interplay of genes and environment through (epi)genetics and metabolomics. Journal of Pediatric and Neonatal Individualized Medicine (JPNIM) 4, e040251–e040251 (2015).
 
-7. Bartels, M. et al. Childhood aggression and the co-occurrence of behavioural and emotional problems: results across ages 3–16 years from multiple raters in six cohorts in the EU-ACTION project. Eur Child Adolesc Psychiatry 27, 1105–1121 (2018).\
+7. Bartels, M. et al. Childhood aggression and the co-occurrence of behavioural and emotional problems: results across ages 3–16 years from multiple raters in six cohorts in the EU-ACTION project. Eur Child Adolesc Psychiatry 27, 1105–1121 (2018).
 
 8. Hagenbeek, F. A. et al. Urinary Amine and Organic Acid Metabolites Evaluated as Markers for Childhood Aggression: The ACTION Biomarker Study. Frontiers in Psychiatry 11, (2020).
 
