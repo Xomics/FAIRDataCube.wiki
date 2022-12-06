@@ -14,3 +14,5 @@
 7 Bartels, M. et al. Childhood aggression and the co-occurrence of behavioural and emotional problems: results across ages 3–16 years from multiple raters in six cohorts in the EU-ACTION project. Eur Child Adolesc Psychiatry 27, 1105–1121 (2018).\
 
 8 Hagenbeek, F. A. et al. Urinary Amine and Organic Acid Metabolites Evaluated as Markers for Childhood Aggression: The ACTION Biomarker Study. Frontiers in Psychiatry 11, (2020).
+
+9 Hagenbeek, F. A. (2022). Omics, Biomarkers, and Aggressive Behavior. [PhD-Thesis - Research and graduation internal, Vrije Universiteit Amsterdam]. proefschrift-aio.nl.
