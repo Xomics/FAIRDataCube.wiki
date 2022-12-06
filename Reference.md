@@ -15,4 +15,4 @@
 
 8 Hagenbeek, F. A. et al. Urinary Amine and Organic Acid Metabolites Evaluated as Markers for Childhood Aggression: The ACTION Biomarker Study. Frontiers in Psychiatry 11, (2020).
 
-9 Hagenbeek, F. A. (2022). Omics, Biomarkers, and Aggressive Behavior. [PhD-Thesis - Research and graduation internal, Vrije Universiteit Amsterdam]. proefschrift-aio.nl.
+9 Hagenbeek, F. A. (2022). Omics, Biomarkers, and Aggressive Behavior. [PhD-Thesis - Research and graduation internal, Vrije Universiteit Amsterdam]. https://research.vu.nl/en/publications/omics-biomarkers-and-aggressive-behavior
