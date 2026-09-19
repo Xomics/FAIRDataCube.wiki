@@ -9,7 +9,7 @@ The FAIR Data Cube (FDCube) is an important infrastructure component in the Neth
 "1.2 Metadata in multi-omics studies":https://github.com/Xomics/FAIRDataCube/wiki/1.2-Metadata-in-multi-omics-studies
 
 
-"1.3 Investigation-Study-Assay":https://github.com/Xomics/FAIRDataCube/wiki/1.3-Investigation-Study-Assay
+"1.3 Investigation-Study-Assay":https://github.com/Xomics/FAIRDataCube/wiki/1.3-Investigation-Study-Assay-(ISA)-metadata-scheme
 
 
 "2. FAIR Data Cube":https://github.com/Xomics/FAIRDataCube/wiki/2.-FAIR-Data-Cube
